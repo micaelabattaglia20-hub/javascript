@@ -6,9 +6,18 @@ let precio2= 2500;
 
 const producto3= "buzitos";
 let precio3= 5000;
- 
-//let total= precio1 + precio2 + precio3;
-//console.log("El total de la compra es: " + total);
+
+const productoslista= [producto1, producto2, producto3];
+console.log("Productos disponibles:");
+for (let i=0; i < productoslista.length; i++) {
+    console.log("- " + productoslista[i]);
+}
+
+if (productoslista.includes("Correa")) {
+    console.log("La correa está disponible para la venta.");
+} else {
+    console.log("La correa no está disponible en este momento.");
+}
 
 function saludar (nombre) {
     console.log("¡Bienvenido/a, " +  nombre);
@@ -56,16 +65,16 @@ switch (seleccion) {
 } while (seleccion != "4"  && seleccion != "5");
  
 
-if (total >= 4000) {
-    alert("El total de su compra es: " + total + " tenes envio gratis");
-} else {
-    alert("El envio sale $500");
-}
-  
-let respuesta = prompt("¿desea finalizar la compra?");
 
-if (respuesta === null || respuesta === "no") {
-  alert("Cancelado.");
-} else {
-  confirm("Continuar para pagar.");
+if (seleccion === "4") {
+    if (total >= 4000) {
+        confirm("El total de su compra es: " + total + " tenés envío gratis");
+    } else {
+        alert("El envío sale $500");
+    }
 }
+
+if (seleccion === 5) {
+  alert ("Tu compra ha sido cancelada, Gracias por su visita.");
+  }
+
