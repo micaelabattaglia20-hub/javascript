@@ -1,0 +1,104 @@
+h1{ 
+font-size: 40px;
+color: rgb(0, 0, 0);
+text-align: center;
+margin: 30px;
+}   
+
+.encabezado{
+    font-size: 20px;
+    color: rgb(101, 83, 33);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.navbar{
+    background-color: rgb(163, 150, 113);
+    padding: 10px 0;
+    color: #000;
+}
+
+.nav-list{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    font-style: normal;
+}
+
+
+
+.containercards{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+}
+
+.card{
+  height: 400px;
+  width: 400px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 8px 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: column;
+}
+
+h2{
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+img{
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+}
+
+.buttons{
+ display: flex;
+ gap: 10px;
+ justify-content: center;
+ background-color: rgb(163, 150, 113);
+ color: white;
+ border: 1px solid rgb(0, 0, 0);
+ padding: 5px 10px;
+ border-radius: 5px;
+ cursor: pointer;
+}
+
+.card h2{
+  margin-bottom: 10px;
+}
+
+.card p{
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.btn.primary{
+  background-color: #d93232;
+  color: #fff;
+}
+
+.size-dropdown{
+  display: flex;
+  text-align: center;
+  background-color: #f8b633;
+  color: #fff;
+}
+.size-select{
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #030303;
+}
+.btn:hover{
+  opacity: 0.85;
+}
