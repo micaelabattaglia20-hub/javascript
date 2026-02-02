@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "nombre": "Piloto impermeable",
+    "descripcion": "Piloto impermeable con capucha",
+    "precio": 6000,
+    "talles": ["S", "M", "L", "XL"]
+  },
+  {
+    "id": 2,
+    "nombre": "Buzito",
+    "descripcion": "Buzito de algodón",
+    "precio": 5000,
+    "talles": ["S", "M", "L"]
+  },
+  {
+    "id": 3,
+    "nombre": "Pretal",
+    "descripcion": "Pretal regulable",
+    "precio": 2500,
+    "talles": ["M", "L"]
+  },
+  {
+    "id": 4,
+    "nombre": "Correa",
+    "descripcion": "Correa resistente",
+    "precio": 1000,
+    "talles": ["S", "M"]
+  },
+  {
+    "id": 5,
+    "nombre": "Campera",
+    "descripcion": "Campera térmica",
+    "precio": 7000,
+    "talles": ["S", "M", "L"]
+  }
+]

@@ -6,11 +6,14 @@
     <title>patitas de pupi</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     
 </head> 
 
 <body class="body"> 
-<header  class="encabezado">   <!--encabezado -->
+<header  class="encabezado">  
   <div>
    <h1>Bienvenido a PATITAS DE PUPI</h1>
    <p class="div">¡Disfruta de nuestra tienda de mascotas!</p>
@@ -22,19 +25,29 @@
    </ul>
   </nav>
  </div>
+ <div><p>Carrito: <span id="contador">0</span> productos</p>
+
+<div id="carrito">
+<aside id="carrito">
+  <h2>🛒 Carrito</h2>
+  <ul id="listaCarrito"></ul>
+  <p id="totalCarrito">Total: $0</p>
+
+  <button id="finalizar">Finalizar compra</button>
+  <button id="vaciarCarrito">Vaciar carrito</button>
+</aside>
 </header> 
 
 
 <div class="containercards">  <!-- contenedor cards -->
 
-  <div class="card">
+  <div id="chaleco" class="card" data-id="1" data-nombre="Chaleco impermeable" data-precio="10000">
      <img src="assets/carousel1 ok.png" alt="pug con chaleco">
     <h2>Chaleco</h2>
     <p>Chaleco blanco a cuadros, con cierre y capucha</p>
     <div class="buttons">
-      <button class="btn primary">Comprar</button>
+      <button class="btn comprar">Comprar</button>
       <div class="size-dropdown">
-               <!-- Lista desplegable -->
       <select class="size-select">
         <option value="" disabled selected>Talle</option>
         <option value="S">S</option>
@@ -47,14 +60,13 @@
    </div>
  
 
-  <div class="card">
+  <div class="card" data-id="1" data-nombre="Piloto impermeable" data-precio="6000">
     <img src="assets/modelo 4pRECOK.png" alt="salchicha con piloto">
     <h2>Piloto</h2>
     <p>Piloto impermeable amarillo, con cierre y capucha</p>
     <div class="buttons">
-      <button class="btn primary">Comprar</button>
+      <button class="btn comprar">Comprar</button>
       <div class="size-dropdown">
-       <!-- Lista desplegable -->
       <select class="size-select">
         <option value="" disabled selected>Talle</option>
         <option value="S">S</option>
@@ -66,15 +78,14 @@
    </div>
    </div>
  
-  <div class="card">
+  <div class="card" data-id="2" data-nombre="Buzos con arabescos" data-precio="5000">
      <img src="assets/modelo 3..jpg" alt="buzos con dibujos">
     <h2>Buzos con arabescos</h2>
     <p>Buzos con arabescos en talles del S al XL</p>
    <div class="buttons">
-      <button class="btn primary">Comprar</button>
+      <button class="btn comprar">Comprar</button>
       <div class="size-dropdown">
-        <!-- Lista desplegable -->
-      <select class="size-select">
+        <select class="size-select">
         <option value="" disabled selected>Talle</option>
         <option value="S">S</option>
         <option value="M">M</option>
@@ -85,14 +96,13 @@
    </div>
    </div>
 
-  <div class="card">
+  <div class="card" data-id="3" data-nombre="Correas" data-precio="4000">
      <img src="assets/image 2 carousel jpg ok (1).jpg" alt="perrito con correas">
     <h2>Correas</h2>
     <p>Correas de cuero de 2 mts. con gancho reforzado</p>
      <div class="buttons">
-      <button class="btn primary">Comprar</button>
+      <button class="btn comprar">Comprar</button>
       <div class="size-dropdown">
-        <!-- Lista desplegable -->
       <select class="size-select">
         <option value="" disabled selected>Talle</option>
         <option value="S">S</option>
@@ -105,14 +115,13 @@
    </div>
 
 
-  <div class="card">
+  <div class="card" data-id="4" data-nombre="Collares" data-precio="3000">
      <img src="assets/image 1 carousel jpg ok (3).jpg" alt="perro con collar">
     <h2>Collares</h2>
     <p>Collares de colores en 4 tamaños distintos</p>
    <div class="buttons">
-      <button class="btn primary">Comprar</button>
+      <button class="btn comprar">Comprar</button>
       <div class="size-dropdown">
-       <!-- Lista desplegable -->
       <select class="size-select">
         <option value="" disabled selected>Talle</option>
         <option value="S">S</option>
