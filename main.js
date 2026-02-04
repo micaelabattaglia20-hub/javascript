@@ -45,23 +45,20 @@ function pedirDatosUsuario() {
   });
 }
 document.addEventListener("DOMContentLoaded", pedirDatosUsuario);
-// ARRAY DE OBJETOS (PRODUCTOS)
-// ==============================
+
+
+
 
 let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
 
-// ==============================
-// DOM
-// ==============================
+
 
 const cards = document.querySelectorAll(".card");
 const listaCarrito = document.getElementById("listaCarrito");
 const totalCarrito = document.getElementById("totalCarrito");
 const contador = document.getElementById("contador");
 
-// ==============================
-// EVENTOS EN LAS CARDS
-// ==============================
+
 
 cards.forEach((card) => {
   const btnComprar = card.querySelector(".comprar");
@@ -89,9 +86,8 @@ cards.forEach((card) => {
   });
 });
 
-// ==============================
-// FUNCIONES
-// ==============================
+
+
 
 function agregarAlCarrito(producto) {
   carrito.push(producto);
@@ -139,9 +135,7 @@ function guardarCarrito() {
   localStorage.setItem("carrito", JSON.stringify(carrito));
 }
 
-// ==============================
-// BOTONES CARRITO
-// ==============================
+
 
 document.getElementById("vaciarCarrito").addEventListener("click", () => {
   carrito = [];
@@ -215,7 +209,8 @@ document.getElementById("finalizar").addEventListener("click", () => {
     }
   });
 });
-// VACIAR EL CARRITO==============================
+
+
 const btnVaciar = document.getElementById("vaciarCarrito");
 
 btnVaciar.addEventListener("click", () => {
@@ -230,7 +225,7 @@ btnVaciar.addEventListener("click", () => {
     cancelButtonColor: "#3085d6"
   }).then((result) => {
     if (result.isConfirmed) {
-      carrito.length = 0; // vacía el carrito
+      carrito.length = 0; 
 
       Swal.fire({
         icon: "success",
@@ -241,7 +236,13 @@ btnVaciar.addEventListener("click", () => {
  }
   });
 });
-// INICIALIZAR
-// ==============================
+
+document.getElementById("botonCarrito").addEventListener("click", () => document.getElementById("carrito").classList.toggle("abierto"));
+
+
+
+
+
+
 
 renderCarrito();
